@@ -1,0 +1,46 @@
+# env / secrets
+.env
+env
+*.env
+secrets.env
+access_token.txt
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# data + models + logs (regenerated)
+data/
+logs/
+sessions/
+catboost_info/
+models/
+*.parquet
+*.pkl
+*.zip
+*.csv
+*.log
+*.jsonl
+*.out
+
+# state files (recreated at runtime)
+runtime.json
+trades.json
+brain_memory.json
+brain_memory.json.bak.*
+paper_trades.json
+paper_trades.json.bak.*
+self_learn_state.json
+stress_trades.json
+tg_offset.txt
+*.lock
+nohup.out
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/
+.claude/

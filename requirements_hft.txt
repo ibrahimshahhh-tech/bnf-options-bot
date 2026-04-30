@@ -1,0 +1,28 @@
+# BNF HFT Scalping Bot — Python dependencies
+# Python 3.10+ required (M2 Mac)
+# pip install -r requirements_hft.txt
+
+# Core
+kiteconnect>=5.0.0
+numpy>=1.26.0
+pandas>=2.1.0
+
+# Async Telegram
+aiogram>=3.7.0
+
+# Data pipeline
+pyarrow>=15.0.0
+
+# Auth / OTP
+pyotp>=2.9.0
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# ML (for training; not needed at runtime)
+scikit-learn>=1.4.0
+
+# Env
+python-dotenv>=1.0.0
+
+# Optional
+tabulate>=0.9.0
